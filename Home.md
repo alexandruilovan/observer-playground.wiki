@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/define-a-subscription-mechanism-in-order-to-notify-multiple-objects-caf6a591ee4b)
